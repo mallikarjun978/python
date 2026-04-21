@@ -1,2 +1,2 @@
 # python
-its a normal project 
+its a python project 
